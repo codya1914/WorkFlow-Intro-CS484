@@ -1,3 +1,2 @@
-# WorkFlow-Intro-CS484
+A simple Python Flask registration system for practicing GitHub Actions.
 
-create file
