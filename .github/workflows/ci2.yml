@@ -4,7 +4,8 @@ on: push
 
 jobs:   
   registration:     
-    runs-on: ubuntu-latest      
+    runs-on: ubuntu-latest  
+    
     steps:       
     - name: Print welcome message         
       run: echo "Registration system workflow started" 
