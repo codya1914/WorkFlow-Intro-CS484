@@ -19,6 +19,7 @@ def validate_password(password):
         if character.isdigit():
             return False
 
+    
     return False
 
 
