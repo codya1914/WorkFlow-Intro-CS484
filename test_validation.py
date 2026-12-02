@@ -48,3 +48,7 @@ def test_future_birthdate():
 
 def test_empty_birthdate():
     assert validate_birthdate('') == False
+
+
+def test_name():
+    assert validate_password("Thisiscoolname1") == True
