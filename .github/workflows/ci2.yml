@@ -8,10 +8,7 @@ jobs:
     
     steps:       
     - name: Print welcome message         
-      run: echo "Registration system workflow started" 
-      
-    - name: Checkout source code         
-      uses: actions/checkout@v7    
+      run: echo "Registration system workflow started"  
       
     - name: Set up Python        
       uses: actions/setup-python@v7         
