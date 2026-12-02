@@ -10,13 +10,14 @@ def validate_name(name):
 
 def validate_password(password):
     # A password must have at least eight characters.
-    if len(password) < 8:
+    if len(password) < 50:
         return False
+    
 
     # A password must contain at least one digit.
     for character in password:
         if character.isdigit():
-            return True
+            return False
 
     return False
 
